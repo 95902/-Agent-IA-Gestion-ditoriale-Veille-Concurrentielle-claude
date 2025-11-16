@@ -1,0 +1,218 @@
+# ============================================
+# EDITORIAL AI AGENT - GIT IGNORE
+# ============================================
+
+# ==================== ENVIRONMENT ====================
+.env
+.env.local
+.env.*.local
+*.env
+
+# ==================== PYTHON ====================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+*.cover
+.hypothesis/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# ==================== MODELS ====================
+# Large model files (download separately)
+models/llm/*.gguf
+models/llm/*.bin
+models/llm/*.safetensors
+models/stable-diffusion/**/*.safetensors
+models/stable-diffusion/**/*.ckpt
+models/stable-diffusion/**/*.bin
+models/embeddings/**/*.bin
+
+# Model cache
+.cache/
+huggingface/
+.huggingface/
+
+# ==================== DATA ====================
+# Scraped data (can be regenerated)
+data/articles_raw/**/*.json
+data/articles_raw/**/*.html
+
+# Generated content
+data/articles_generated/**/*.md
+data/articles_generated/**/*.json
+
+# Generated images
+data/images/**/*.png
+data/images/**/*.jpg
+data/images/**/*.jpeg
+
+# Database
+data/database/*.db
+data/database/*.db-journal
+data/database/*.db-wal
+data/database/*.db-shm
+
+# Logs
+data/logs/**/*.log
+data/logs/**/*.txt
+
+# ==================== NODE / FRONTEND ====================
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build outputs
+frontend/dist/
+frontend/build/
+frontend/.next/
+frontend/out/
+
+# Frontend cache
+.cache/
+.parcel-cache/
+.vite/
+.turbo/
+
+# ==================== N8N ====================
+# n8n data (contains credentials)
+n8n/.n8n/
+n8n/database.sqlite
+
+# Credentials (sensitive)
+n8n/credentials/*.json
+
+# ==================== DOCKER ====================
+# Docker volumes
+docker/volumes/
+
+# Docker compose overrides
+docker-compose.override.yml
+
+# ==================== OS ====================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ==================== TEMPORARY FILES ====================
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.*.swp
+
+# ==================== SECRETS & CREDENTIALS ====================
+secrets/
+*.key
+*.pem
+*.cert
+credentials.json
+auth.json
+
+# ==================== BACKUPS ====================
+*.backup
+*.bak
+*.old
+
+# ==================== TESTING ====================
+.tox/
+.coverage.*
+coverage.xml
+*.cover
+
+# ==================== DOCUMENTATION ====================
+# Build outputs
+docs/_build/
+docs/.doctrees/
+
+# ==================== MISC ====================
+# Editor configs
+*.sublime-project
+*.sublime-workspace
+
+# Thumbnails
+._*
+
+# Files that might appear in the root
+.installed
+.bundle
+vendor/
+
+# ==================== KEEP ====================
+# Keep example files
+!.env.example
+!docker-compose.example.yml
+
+# Keep README in model directories
+!models/**/README.md
+!data/**/README.md
+
+# Keep gitkeep for empty directories
+!.gitkeep
